@@ -1,5 +1,4 @@
-// patchr:replace module github.com/wreulicke/{{ input "repo" }}
-module github.com/wreulicke/go-cli-template
+module github.com/wreulicke/changelog-tools
 
 go 1.24.1
 

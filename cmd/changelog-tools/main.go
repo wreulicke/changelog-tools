@@ -37,6 +37,7 @@ func NewApp() *cobra.Command {
 
 	c.AddCommand(
 		NewVersionCommand(),
+		NewAppendSectionCommand(),
 	)
 
 	return &c

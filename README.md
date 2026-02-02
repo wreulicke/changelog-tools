@@ -1,25 +1,22 @@
-<!-- patchr:template-start -->
-<!-- # {{ input "name" }} -->
-<!-- patchr:template-end -->
-<!-- patchr:remove -->
-# go-cli-template
+# changelog-tools
 
-This is my repository template for cli tool in go.
+This is a CLI tool to manage changelog files based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/) standard.
 
 ## Installation
 
-```
+```bash
+go install github.com/wreulicke/changelog-tools/cmd/changelog-tools@latest
 ```
 
 ## Usage
 
 <!-- patchr:cut-start -->
 ```bash
-go-cli-template
+changelog-tools
 
 Usage:
-  go-cli-template [flags]
-  go-cli-template [command]
+  changelog-tools [flags]
+  changelog-tools [command]
 
 Available Commands:
   completion  Generate the autocompletion script for the specified shell
@@ -27,9 +24,9 @@ Available Commands:
   version     show version
 
 Flags:
-  -h, --help   help for go-cli-template
+  -h, --help   help for changelog-tools
 
-Use "go-cli-template [command] --help" for more information about a command.
+Use "changelog-tools [command] --help" for more information about a command.
 ```
 <!-- patchr:cut-end -->
 
