@@ -68,7 +68,7 @@ func NewAppendSectionCommand() *cobra.Command {
 		Use:   "append-section",
 		Short: "append section to changelog",
 		RunE: func(cmd *cobra.Command, args []string) error {
-			f, err := os.Open(path)
+			f, err := os.OpenFile(path, os.O_RDWR, 0o644)
 			if err != nil {
 				return fmt.Errorf("cannot open changelog file: %w", err)
 			}
@@ -91,7 +91,7 @@ func NewAppendSectionCommand() *cobra.Command {
 				return fmt.Errorf("cannot seek changelog file: %w", err)
 			}
 
-			_, err = f.Write(bs.Bytes())
+			_, err = io.Copy(f, &bs)
 			if err != nil {
 				return fmt.Errorf("cannot write changelog file: %w", err)
 			}
