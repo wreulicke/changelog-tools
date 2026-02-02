@@ -10,7 +10,6 @@ go install github.com/wreulicke/changelog-tools/cmd/changelog-tools@latest
 
 ## Usage
 
-<!-- patchr:cut-start -->
 ```bash
 changelog-tools
 
@@ -28,7 +27,6 @@ Flags:
 
 Use "changelog-tools [command] --help" for more information about a command.
 ```
-<!-- patchr:cut-end -->
 
 ## License
 
