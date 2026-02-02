@@ -18,9 +18,10 @@ Usage:
   changelog-tools [command]
 
 Available Commands:
-  completion  Generate the autocompletion script for the specified shell
-  help        Help about any command
-  version     show version
+  append-section append section to changelog
+  completion     Generate the autocompletion script for the specified shell
+  help           Help about any command
+  version        show version
 
 Flags:
   -h, --help   help for changelog-tools
